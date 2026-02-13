@@ -1,0 +1,13 @@
+{
+  "tickers_discussed": [
+    "AAPL",
+    "NVDA"
+  ],
+  "analysis_history": [],
+  "running_analysis_notes": [
+    "Analyzed AAPL for query: Analyze AAPL for me",
+    "Analyzed AAPL for query: Analyze AAPL stock",
+    "Analyzed NVDA for query: Should I invest in NVDA or buy Treasury bonds given the current macro outlook, and what options stra"
+  ],
+  "portfolio_context": {}
+}

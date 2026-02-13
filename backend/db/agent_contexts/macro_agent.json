@@ -1,0 +1,15 @@
+{
+  "tickers_discussed": [
+    "GOOGL",
+    "MSFT",
+    "NVDA",
+    "USD"
+  ],
+  "analysis_history": [],
+  "running_analysis_notes": [
+    "Analyzed NVDA for query: How should I hedge my NVDA position with options given the current macro environment?",
+    "Analyzed NVDA, MSFT, GOOGL for query: Analyze NVDA, MSFT, and GOOGL for a tech-heavy portfolio",
+    "Analyzed GOOGL, USD for query: Analyse GOOGL for investing 100k USD for the next 5 years"
+  ],
+  "portfolio_context": {}
+}
